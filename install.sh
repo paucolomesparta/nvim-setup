@@ -83,7 +83,7 @@ install_homebrew() {
   fi
   eval "$(/opt/homebrew/bin/brew shellenv)"
   info "Running brew bundle..."
-  brew bundle --file="$DOTFILES/Brewfile" --no-lock
+  brew bundle --file="$DOTFILES/Brewfile"
   success "Homebrew packages installed"
   mark_installed "Brewfile packages"
 }
